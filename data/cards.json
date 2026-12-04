@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Виваль Максим",
+    "plan": 100,
+    "noplan": 0,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": false
+  },
+  {
+    "name": "Галенко Олена",
+    "plan": 100,
+    "noplan": 66,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": true
+  },
+  {
+    "name": "Глущенко Ярослав",
+    "plan": 100,
+    "noplan": 0,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": false
+  },
+  {
+    "name": "Заліско Олександра",
+    "plan": 100,
+    "noplan": 0,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": false
+  },
+  {
+    "name": "Казаков Станіслав",
+    "plan": 0,
+    "noplan": 66,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": true
+  },
+  {
+    "name": "Лазарук Іван",
+    "plan": 100,
+    "noplan": 0,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": false
+  },
+  {
+    "name": "Лебедь Наталія",
+    "plan": 50,
+    "noplan": 50,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": true
+  },
+  {
+    "name": "Левицький Денис",
+    "plan": 100,
+    "noplan": 0,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": false
+  },
+  {
+    "name": "Магарський Андрій",
+    "plan": 50,
+    "noplan": 60,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": true
+  },
+  {
+    "name": "Пшеняцький Артем",
+    "plan": "н/з",
+    "noplan": "н/з",
+    "expired": "н/з",
+    "helpdesk": null,
+    "problem": false
+  },
+  {
+    "name": "Семенишин Аліна",
+    "plan": 25,
+    "noplan": 75,
+    "expired": 0,
+    "helpdesk": null,
+    "problem": true
+  },
+  {
+    "name": "Філімонова Ірина",
+    "plan": 66.66,
+    "noplan": 50,
+    "expired": 1,
+    "helpdesk": null,
+    "problem": true
+  }
+]
